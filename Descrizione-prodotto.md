@@ -1,12 +1,13 @@
 PROGETTO MATURITA'
 
 cosa prevede?
+
 Il progetto che cercheremo di portare a termine riprende un nostro vecchio progetto che avevamo pensato e cercati di ideare per l'openDay.
 Riprendendo questo progetto vogliamo mogliorare aspetti che avevamo gia implementato come la lettura dei prodotti tramite webcam che pensiamo di sostituire con un lettore laser, migliorare funzioni che avevamo gia implementato e introdurre nuove funzioni. In conseguenza a ciò miglioreremo l'applicazione desktop, e quella che riguarda il sito web; inoltre aggiungeremo un applicazione Android che ci permetterà di usare le varie funzioni del progetto.
 
 quali sono le funzioni?
 
-*DESKTOP
+**DESKTOP**
 - aggiungi prodotto
 - elimina prodotto
 - ricerca
@@ -14,13 +15,13 @@ quali sono le funzioni?
 - ricette (NUOVO)
 - registrazione (NUOVO)
 
-*WEB
+**WEB**
 - viasualizza contenuto
 - ricerca
 - lista spesa (NUOVO)
 - registrazione (NUOVO)
 
-*APPLICAZIONE ANDROID (NUOVO)
+**APPLICAZIONE ANDROID** (NUOVO)
 - visualizzazione
 - ricerca
 - gestione dispensa
