@@ -4,6 +4,6 @@
 
 * [[Componenti gruppo ]]
 
-*[[WBS]]
+* [[WBS]]
 
 
