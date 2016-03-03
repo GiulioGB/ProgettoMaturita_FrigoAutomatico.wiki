@@ -1,7 +1,7 @@
 ### INDICE:
 
-*[[Descrizione prodotto]]
+* [[Descrizione prodotto]]
 
-*[[Componenti gruppo ]]
+* [[Componenti gruppo ]]
 
 
