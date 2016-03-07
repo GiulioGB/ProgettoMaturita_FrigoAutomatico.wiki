@@ -62,15 +62,15 @@ Inoltre sarà possibile per ogni componente della famiglia creare un proprio
 
 account nel quale si potrà inserire la dieta da rispettare, ed ogni qual 
 
-volta manchi un protoddo essenziale per la vostra dieta verrete avvisati.
+volta manchi un prodotto essenziale per la vostra dieta verrete avvisati.
 
 
 
-Passando ad usare il sito-web il tutto partirà da una registrazio/login dopo 
+Passando ad usare il sito-web il tutto partirà da una registrazione/login dopo 
 
 la quale sarà possibile in anzi tutto visualizzare l'elenco di  tutti i 
 
-prodotti all'interno del frigo ed effuttuare delle ricerche per verificare 
+prodotti all'interno del frigo ed effettuare delle ricerche per verificare 
 
 quali prodotti sono presenti e meno. Sarà anche possibile consultare una 
 
@@ -78,11 +78,11 @@ lista della spesa che si creerà in base ai prodotti mancati.
 
 
 
-Per finere passando all'applicazione Android sarà possibile come nel sito 
+Per finire passando all'applicazione Android sarà possibile come nel sito 
 
 visualizzare l'elenco dei prodotti ed effettuare la ricerca di quest'ultimi.
 
-In più l'appliazione ci permetterà di gestire le nostre dispense aggingendo o 
+In più l'applicazione ci permetterà di gestire le nostre dispense aggiungendo o 
 
 eliminando i prodotti finiti tramite la fotocamera, visualizzare tutti i 
 
