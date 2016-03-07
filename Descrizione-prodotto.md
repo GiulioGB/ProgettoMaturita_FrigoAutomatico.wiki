@@ -36,6 +36,10 @@ quali sono le funzioni?
 
 
 
+
+
+
+
 Il progetto prevederà un'applicazione desktop, un sito web, e un' 
 
 applicazione Android; tramite le quali sarà possibile controllare le varie 
