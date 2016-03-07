@@ -1,1 +1,1 @@
-Per visualizzare la WBS di primo livello cliccare sul seguente [LINK](https://github.com/GiulioGB/ProgettoMaturita_FrigoAutomatico/tree/master/WBS)
+Per visualizzare la WBS di primo livello cliccare sul seguente [LINK](https://github.com/GiulioGB/ProgettoMaturita_FrigoAutomatico/blob/master/Progettazione/Progetto.maturita.mpp)
