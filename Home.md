@@ -11,7 +11,7 @@
 * [[Progetto]]
 
 ### PRESENTAZIONE:
-* [[SLIDE DI PRESENTAZIONE ]]
+* [[Slide di presentazione]]
 
 
 
