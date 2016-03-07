@@ -1,16 +1,16 @@
 ### INDICE:
 
-## DESCRIZIONE:
+### DESCRIZIONE:
 * [[Descrizione prodotto]]
 
-## PROGETTAZIONE:
+### PROGETTAZIONE:
 * [[Componenti gruppo ]]
 * [[WBS]]
 
-## IMPLEMENTAZIONE:
+### IMPLEMENTAZIONE:
 * [[Progetto]]
 
-## PRESENTAZIONE:
+### PRESENTAZIONE:
 * [[SLIDE DI PRESENTAZIONE ]]
 
 
