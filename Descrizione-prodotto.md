@@ -32,11 +32,9 @@ quali sono le funzioni?
 	- opzione dieta
 	- ricette
 
+____________________________________________________________________________________________
 
-
-
-
-
+**DEPLIANT / MANUALE D'USO**
 
 
 
