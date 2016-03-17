@@ -1,9 +1,9 @@
-DIAGRAMMA DELLE CLASSI:
+**DIAGRAMMA DELLE CLASSI:**
 
 
--classe: Prodotto
+**-classe:** Prodotto
 
--attributi:
+**-attributi:**
 
 	string nome
 
@@ -11,7 +11,7 @@ DIAGRAMMA DELLE CLASSI:
 
 	CData dataScadenza
 
--metodi:
+**-metodi:**
 
 	Prodotto()
 
@@ -32,15 +32,15 @@ DIAGRAMMA DELLE CLASSI:
 
  
 
--classe: gestioneProdottto
+**-classe:** gestioneProdottto
 
--attributi:
+**-attributi:**
 
 	Prodotto prodotto
 
 	Prodotto vett[]
 
--metodi:
+**-metodi:**
 
 	gestioneProdotto()
 
@@ -56,9 +56,9 @@ DIAGRAMMA DELLE CLASSI:
 
 
 
--classe: Utente
+**-classe:** Utente
 
--attributi:
+**-attributi:**
 
 	string nome
 
@@ -70,7 +70,7 @@ DIAGRAMMA DELLE CLASSI:
 
 	float altezza
 
--metodi:
+**-metodi:**
 	Utente()
 
 	Utente(string nome, string cognome)
@@ -97,13 +97,13 @@ DIAGRAMMA DELLE CLASSI:
 
 
 
--classe: Registrazione
+**-classe:** Registrazione
 
--attributi:
+**-attributi:**
 
 	Utente utente
 
--metodi:
+**-metodi:**
 
 	Registrazione()
 
@@ -113,9 +113,9 @@ DIAGRAMMA DELLE CLASSI:
 
 
 
--classe: Ricetta
+**-classe:** Ricetta
 
--attributi:
+**-attributi:**
 
 	int codice
 
@@ -123,7 +123,7 @@ DIAGRAMMA DELLE CLASSI:
 
 	Prodotto prodotti[]
 
--metodi:
+**-metodi:**
 
 	Ricetta()
 
