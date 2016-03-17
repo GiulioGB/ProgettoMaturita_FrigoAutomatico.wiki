@@ -6,6 +6,7 @@
 ### PROGETTAZIONE:
 * [[Componenti gruppo ]]
 * [[WBS]]
+* [[Diagramma delle classi]]
 
 ### IMPLEMENTAZIONE:
 * [[Progetto]]
