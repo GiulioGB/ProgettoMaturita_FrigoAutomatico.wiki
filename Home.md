@@ -10,6 +10,7 @@
 
 ### IMPLEMENTAZIONE:
 * [[Progetto]]
+* [[ Osservazioni ]]
 
 ### PRESENTAZIONE:
 * [[Slide di presentazione]]
